@@ -1,0 +1,34 @@
+{
+  "image": "copenhagen_center_271119008003345.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/copenhagen_center/copenhagen_center_271119008003345.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "bicycle": 0.0011,
+    "car": 0.0195,
+    "person": 0.0025
+  },
+  "accessibility_score": 0.5265,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0025,
+      "impact": 0.0225
+    },
+    "bicycle": {
+      "coverage": 0.0011,
+      "impact": 0.005
+    },
+    "car": {
+      "coverage": 0.0195,
+      "impact": -0.0209
+    },
+    "diversity_bonus": {
+      "num_classes": 3,
+      "impact": 0.02
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

@@ -1,0 +1,15 @@
+{
+  "image": "sydney_cbd_2957534634566730.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/sydney_cbd/sydney_cbd_2957534634566730.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "boat": 0.0086
+  },
+  "accessibility_score": 0.5,
+  "scoring_details": {},
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

@@ -1,0 +1,20 @@
+{
+  "image": "amsterdam_center_622836829397267.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/amsterdam_center/amsterdam_center_622836829397267.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "pottedplant": 0.01
+  },
+  "accessibility_score": 0.509,
+  "scoring_details": {
+    "pottedplant": {
+      "coverage": 0.01,
+      "impact": 0.009
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

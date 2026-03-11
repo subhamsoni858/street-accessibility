@@ -1,0 +1,25 @@
+{
+  "image": "cairo_downtown_182813263720795.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/cairo_downtown/cairo_downtown_182813263720795.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "car": 0.0255,
+    "person": 0.0018
+  },
+  "accessibility_score": 0.4951,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0018,
+      "impact": 0.0191
+    },
+    "car": {
+      "coverage": 0.0255,
+      "impact": -0.024
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

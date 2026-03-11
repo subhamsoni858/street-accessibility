@@ -1,0 +1,25 @@
+{
+  "image": "mumbai_colaba_644987647896867.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/mumbai_colaba/mumbai_colaba_644987647896867.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1152
+  },
+  "segmentation": {
+    "bus": 0.0159,
+    "person": 0.0019
+  },
+  "accessibility_score": 0.5272,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0019,
+      "impact": 0.0196
+    },
+    "bus": {
+      "coverage": 0.0159,
+      "impact": 0.0076
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

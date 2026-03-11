@@ -1,0 +1,21 @@
+{
+  "image": "sydney_cbd_933410587444085.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/sydney_cbd/sydney_cbd_933410587444085.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "boat": 0.099,
+    "person": 0.0028
+  },
+  "accessibility_score": 0.5238,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0028,
+      "impact": 0.0238
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

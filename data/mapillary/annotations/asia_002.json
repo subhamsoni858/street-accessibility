@@ -1,0 +1,34 @@
+{
+  "image": "asia_002.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/images/asia_002.jpg",
+  "image_size": {
+    "width": 3264,
+    "height": 2448
+  },
+  "segmentation": {
+    "bicycle": 0.0037,
+    "car": 0.0151,
+    "person": 0.0091
+  },
+  "accessibility_score": 0.5536,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0091,
+      "impact": 0.0429
+    },
+    "bicycle": {
+      "coverage": 0.0037,
+      "impact": 0.0091
+    },
+    "car": {
+      "coverage": 0.0151,
+      "impact": -0.0184
+    },
+    "diversity_bonus": {
+      "num_classes": 3,
+      "impact": 0.02
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

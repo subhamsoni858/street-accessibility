@@ -1,0 +1,39 @@
+{
+  "image": "bogota_center_1493962425258406.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/bogota_center/bogota_center_1493962425258406.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1024
+  },
+  "segmentation": {
+    "bus": 0.0247,
+    "car": 0.0003,
+    "motorbike": 0.0044,
+    "person": 0.0311
+  },
+  "accessibility_score": 0.6002,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0311,
+      "impact": 0.0794
+    },
+    "car": {
+      "coverage": 0.0003,
+      "impact": -0.0026
+    },
+    "bus": {
+      "coverage": 0.0247,
+      "impact": 0.0094
+    },
+    "motorbike": {
+      "coverage": 0.0044,
+      "impact": -0.006
+    },
+    "diversity_bonus": {
+      "num_classes": 4,
+      "impact": 0.02
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

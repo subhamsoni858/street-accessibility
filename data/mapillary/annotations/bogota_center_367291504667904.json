@@ -1,0 +1,25 @@
+{
+  "image": "bogota_center_367291504667904.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/bogota_center/bogota_center_367291504667904.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1152
+  },
+  "segmentation": {
+    "bicycle": 0.0045,
+    "person": 0.0042
+  },
+  "accessibility_score": 0.5392,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0042,
+      "impact": 0.0292
+    },
+    "bicycle": {
+      "coverage": 0.0045,
+      "impact": 0.0101
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

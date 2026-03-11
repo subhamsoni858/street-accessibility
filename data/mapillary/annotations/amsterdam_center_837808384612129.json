@@ -1,0 +1,38 @@
+{
+  "image": "amsterdam_center_837808384612129.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/amsterdam_center/amsterdam_center_837808384612129.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "bicycle": 0.0324,
+    "car": 0.1023,
+    "person": 0.0722
+  },
+  "accessibility_score": 0.6999,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0722,
+      "impact": 0.1209
+    },
+    "bicycle": {
+      "coverage": 0.0324,
+      "impact": 0.027
+    },
+    "car": {
+      "coverage": 0.1023,
+      "impact": -0.048
+    },
+    "diversity_bonus": {
+      "num_classes": 3,
+      "impact": 0.02
+    },
+    "high_pedestrian_bonus": {
+      "person_coverage": 0.0722,
+      "impact": 0.08
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

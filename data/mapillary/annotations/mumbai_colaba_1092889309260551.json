@@ -1,0 +1,25 @@
+{
+  "image": "mumbai_colaba_1092889309260551.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/mumbai_colaba/mumbai_colaba_1092889309260551.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "car": 0.0225,
+    "pottedplant": 0.1362
+  },
+  "accessibility_score": 0.5107,
+  "scoring_details": {
+    "car": {
+      "coverage": 0.0225,
+      "impact": -0.0225
+    },
+    "pottedplant": {
+      "coverage": 0.1362,
+      "impact": 0.0332
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

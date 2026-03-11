@@ -1,0 +1,25 @@
+{
+  "image": "tokyo_shibuya_345256157344418.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/tokyo_shibuya/tokyo_shibuya_345256157344418.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "bus": 0.0004,
+    "person": 0.0013
+  },
+  "accessibility_score": 0.5174,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0013,
+      "impact": 0.0162
+    },
+    "bus": {
+      "coverage": 0.0004,
+      "impact": 0.0012
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

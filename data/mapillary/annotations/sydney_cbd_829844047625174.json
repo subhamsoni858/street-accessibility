@@ -1,0 +1,30 @@
+{
+  "image": "sydney_cbd_829844047625174.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/sydney_cbd/sydney_cbd_829844047625174.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1024
+  },
+  "segmentation": {
+    "aeroplane": 0.1066,
+    "car": 0.147,
+    "person": 0.0006
+  },
+  "accessibility_score": 0.4735,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0006,
+      "impact": 0.011
+    },
+    "car": {
+      "coverage": 0.147,
+      "impact": -0.0575
+    },
+    "diversity_bonus": {
+      "num_classes": 3,
+      "impact": 0.02
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

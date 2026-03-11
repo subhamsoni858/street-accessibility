@@ -1,0 +1,16 @@
+image,score,source
+africa_001.jpg,0.508,auto_segmentation
+africa_002.jpg,0.5364,auto_segmentation
+asia_001.jpg,0.4933,auto_segmentation
+asia_002.jpg,0.5536,auto_segmentation
+europe_001.jpg,0.4984,auto_segmentation
+europe_002.jpg,0.5184,auto_segmentation
+img1.jpg,0.4646,auto_segmentation
+img2.jpg,0.4937,auto_segmentation
+img3.jpg,0.4927,auto_segmentation
+northamerica_001.jpg,0.514,auto_segmentation
+northamerica_002.jpg,0.5942,auto_segmentation
+oceania_001.jpg,0.4894,auto_segmentation
+oceania_002.jpg,0.4841,auto_segmentation
+southamerica_001.jpg,0.7381,auto_segmentation
+southamerica_002.jpg,0.4908,auto_segmentation

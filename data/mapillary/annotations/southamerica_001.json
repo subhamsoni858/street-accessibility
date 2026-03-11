@@ -1,0 +1,38 @@
+{
+  "image": "southamerica_001.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/images/southamerica_001.jpg",
+  "image_size": {
+    "width": 4000,
+    "height": 3000
+  },
+  "segmentation": {
+    "bicycle": 0.0327,
+    "car": 0.0005,
+    "person": 0.0645
+  },
+  "accessibility_score": 0.7381,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0645,
+      "impact": 0.1143
+    },
+    "bicycle": {
+      "coverage": 0.0327,
+      "impact": 0.0271
+    },
+    "car": {
+      "coverage": 0.0005,
+      "impact": -0.0034
+    },
+    "diversity_bonus": {
+      "num_classes": 3,
+      "impact": 0.02
+    },
+    "high_pedestrian_bonus": {
+      "person_coverage": 0.0645,
+      "impact": 0.08
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

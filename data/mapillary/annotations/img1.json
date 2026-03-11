@@ -1,0 +1,20 @@
+{
+  "image": "img1.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/images/img1.jpg",
+  "image_size": {
+    "width": 3784,
+    "height": 5676
+  },
+  "segmentation": {
+    "car": 0.0557
+  },
+  "accessibility_score": 0.4646,
+  "scoring_details": {
+    "car": {
+      "coverage": 0.0557,
+      "impact": -0.0354
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

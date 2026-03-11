@@ -1,0 +1,25 @@
+{
+  "image": "portland_downtown_308407844357977.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/portland_downtown/portland_downtown_308407844357977.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1152
+  },
+  "segmentation": {
+    "car": 0.0627,
+    "person": 0.0001
+  },
+  "accessibility_score": 0.4669,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0001,
+      "impact": 0.0045
+    },
+    "car": {
+      "coverage": 0.0627,
+      "impact": -0.0376
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

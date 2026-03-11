@@ -1,0 +1,25 @@
+{
+  "image": "lagos_island_1371190109923244.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/lagos_island/lagos_island_1371190109923244.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "bus": 0.0346,
+    "person": 0.0009
+  },
+  "accessibility_score": 0.5247,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0009,
+      "impact": 0.0135
+    },
+    "bus": {
+      "coverage": 0.0346,
+      "impact": 0.0112
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

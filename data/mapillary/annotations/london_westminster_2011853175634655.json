@@ -1,0 +1,20 @@
+{
+  "image": "london_westminster_2011853175634655.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/london_westminster/london_westminster_2011853175634655.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "car": 0.0344
+  },
+  "accessibility_score": 0.4722,
+  "scoring_details": {
+    "car": {
+      "coverage": 0.0344,
+      "impact": -0.0278
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

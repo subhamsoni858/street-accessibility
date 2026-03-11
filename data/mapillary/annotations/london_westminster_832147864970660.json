@@ -1,0 +1,30 @@
+{
+  "image": "london_westminster_832147864970660.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/london_westminster/london_westminster_832147864970660.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1024
+  },
+  "segmentation": {
+    "cat": 0.0265,
+    "dog": 0.0368,
+    "person": 0.0026
+  },
+  "accessibility_score": 0.5545,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0026,
+      "impact": 0.0229
+    },
+    "dog": {
+      "coverage": 0.0368,
+      "impact": 0.0115
+    },
+    "diversity_bonus": {
+      "num_classes": 3,
+      "impact": 0.02
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

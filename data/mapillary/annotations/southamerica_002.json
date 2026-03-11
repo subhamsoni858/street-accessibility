@@ -1,0 +1,25 @@
+{
+  "image": "southamerica_002.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/images/southamerica_002.jpg",
+  "image_size": {
+    "width": 3232,
+    "height": 2424
+  },
+  "segmentation": {
+    "car": 0.0343,
+    "person": 0.0017
+  },
+  "accessibility_score": 0.4908,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0017,
+      "impact": 0.0186
+    },
+    "car": {
+      "coverage": 0.0343,
+      "impact": -0.0278
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

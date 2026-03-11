@@ -1,0 +1,25 @@
+{
+  "image": "northamerica_001.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/images/northamerica_001.jpg",
+  "image_size": {
+    "width": 3840,
+    "height": 2160
+  },
+  "segmentation": {
+    "car": 0.0007,
+    "person": 0.0016
+  },
+  "accessibility_score": 0.514,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0016,
+      "impact": 0.018
+    },
+    "car": {
+      "coverage": 0.0007,
+      "impact": -0.004
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

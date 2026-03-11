@@ -1,0 +1,39 @@
+{
+  "image": "mumbai_colaba_2700327470161181.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/mumbai_colaba/mumbai_colaba_2700327470161181.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1152
+  },
+  "segmentation": {
+    "bicycle": 0.0512,
+    "car": 0.0188,
+    "motorbike": 0.048,
+    "person": 0.0462
+  },
+  "accessibility_score": 0.6104,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0462,
+      "impact": 0.0967
+    },
+    "bicycle": {
+      "coverage": 0.0512,
+      "impact": 0.0339
+    },
+    "car": {
+      "coverage": 0.0188,
+      "impact": -0.0206
+    },
+    "motorbike": {
+      "coverage": 0.048,
+      "impact": -0.0197
+    },
+    "diversity_bonus": {
+      "num_classes": 4,
+      "impact": 0.02
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

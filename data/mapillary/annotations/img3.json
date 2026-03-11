@@ -1,0 +1,25 @@
+{
+  "image": "img3.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/images/img3.jpg",
+  "image_size": {
+    "width": 4024,
+    "height": 6048
+  },
+  "segmentation": {
+    "car": 0.0054,
+    "pottedplant": 0.0017
+  },
+  "accessibility_score": 0.4927,
+  "scoring_details": {
+    "car": {
+      "coverage": 0.0054,
+      "impact": -0.011
+    },
+    "pottedplant": {
+      "coverage": 0.0017,
+      "impact": 0.0037
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

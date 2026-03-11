@@ -1,0 +1,34 @@
+{
+  "image": "europe_002.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/images/europe_002.jpg",
+  "image_size": {
+    "width": 3264,
+    "height": 2448
+  },
+  "segmentation": {
+    "bus": 0.0152,
+    "car": 0.0081,
+    "person": 0.0001
+  },
+  "accessibility_score": 0.5184,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0001,
+      "impact": 0.0045
+    },
+    "car": {
+      "coverage": 0.0081,
+      "impact": -0.0135
+    },
+    "bus": {
+      "coverage": 0.0152,
+      "impact": 0.0074
+    },
+    "diversity_bonus": {
+      "num_classes": 3,
+      "impact": 0.02
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

@@ -1,0 +1,39 @@
+# ── Python ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# ── Jupyter ─────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Data (too large for git) ────────────────
+data/mapillary/images/
+data/images/*.jpg
+data/images/*.jpeg
+data/images/*.png
+
+# ── Models (too large for git) ──────────────
+models/*.pth
+
+# ── OS ──────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ─────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Misc ────────────────────────────────────
+*.log
+.env

@@ -1,0 +1,25 @@
+{
+  "image": "africa_001.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/images/africa_001.jpg",
+  "image_size": {
+    "width": 4608,
+    "height": 3456
+  },
+  "segmentation": {
+    "car": 0.0093,
+    "person": 0.0025
+  },
+  "accessibility_score": 0.508,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0025,
+      "impact": 0.0225
+    },
+    "car": {
+      "coverage": 0.0093,
+      "impact": -0.0145
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

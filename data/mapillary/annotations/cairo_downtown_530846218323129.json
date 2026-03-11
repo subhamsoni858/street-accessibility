@@ -1,0 +1,13 @@
+{
+  "image": "cairo_downtown_530846218323129.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/cairo_downtown/cairo_downtown_530846218323129.jpg",
+  "image_size": {
+    "width": 2047,
+    "height": 1537
+  },
+  "segmentation": {},
+  "accessibility_score": 0.5,
+  "scoring_details": {},
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

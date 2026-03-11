@@ -1,0 +1,25 @@
+{
+  "image": "new_york_manhattan_1105911356597158.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/new_york_manhattan/new_york_manhattan_1105911356597158.jpg",
+  "image_size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "segmentation": {
+    "car": 0.2106,
+    "person": 0.0001
+  },
+  "accessibility_score": 0.4357,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0001,
+      "impact": 0.0045
+    },
+    "car": {
+      "coverage": 0.2106,
+      "impact": -0.0688
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

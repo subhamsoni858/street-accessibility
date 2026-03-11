@@ -1,0 +1,15 @@
+{
+  "image": "berlin_mitte_606082122369614.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/berlin_mitte/berlin_mitte_606082122369614.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1536
+  },
+  "segmentation": {
+    "train": 0.0007
+  },
+  "accessibility_score": 0.5,
+  "scoring_details": {},
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

@@ -1,0 +1,34 @@
+{
+  "image": "berlin_mitte_149653260973693.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/mapillary/images/berlin_mitte/berlin_mitte_149653260973693.jpg",
+  "image_size": {
+    "width": 2048,
+    "height": 1024
+  },
+  "segmentation": {
+    "car": 0.0051,
+    "motorbike": 0.0299,
+    "person": 0.0002
+  },
+  "accessibility_score": 0.5001,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0002,
+      "impact": 0.0064
+    },
+    "car": {
+      "coverage": 0.0051,
+      "impact": -0.0107
+    },
+    "motorbike": {
+      "coverage": 0.0299,
+      "impact": -0.0156
+    },
+    "diversity_bonus": {
+      "num_classes": 3,
+      "impact": 0.02
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}

@@ -1,0 +1,39 @@
+{
+  "image": "northamerica_002.jpg",
+  "image_path": "/Users/subhamsoni/Desktop/street-accessibility/data/images/northamerica_002.jpg",
+  "image_size": {
+    "width": 4608,
+    "height": 3456
+  },
+  "segmentation": {
+    "bicycle": 0.017,
+    "bus": 0.0,
+    "car": 0.0002,
+    "person": 0.0159
+  },
+  "accessibility_score": 0.5942,
+  "scoring_details": {
+    "person": {
+      "coverage": 0.0159,
+      "impact": 0.0567
+    },
+    "bicycle": {
+      "coverage": 0.017,
+      "impact": 0.0196
+    },
+    "car": {
+      "coverage": 0.0002,
+      "impact": -0.0021
+    },
+    "bus": {
+      "coverage": 0.0,
+      "impact": 0.0
+    },
+    "diversity_bonus": {
+      "num_classes": 4,
+      "impact": 0.02
+    }
+  },
+  "model_used": "deeplabv3_resnet101_coco",
+  "score_type": "auto_generated"
+}
